@@ -56,51 +56,51 @@
     </g>
   </g>
   <g transform="translate(599 18)">
-    <g class="message question" style="--delay:0.6s">
+    <g class="message question" style="--delay:9s">
       <rect width="281" height="42" rx="20"/>
       <text x="17" y="27">How’s the weather over there?</text>
     </g>
   </g>
   <g transform="translate(470 71)">
-    <g class="message" style="--delay:2s">
+    <g class="message" style="--delay:10.4s">
       <rect width="392" height="42" rx="20"/>
       <text x="17" y="27">Still raining. The corgi’s doing desk laps. 🐾</text>
     </g>
   </g>
   <g transform="translate(568 124)">
-    <g class="message question" style="--delay:3.5s">
+    <g class="message question" style="--delay:12.1s">
       <rect width="312" height="42" rx="20"/>
       <text x="17" y="27">What do you do when it clears up?</text>
     </g>
   </g>
   <g transform="translate(470 177)">
-    <g class="message" style="--delay:5s">
+    <g class="message" style="--delay:13.6s">
       <rect width="393" height="68" rx="20"/>
       <text x="17" y="27">I play football and basketball. ⚽ 🏀</text>
       <text x="17" y="53">If Manchester United are playing, I’m watching.</text>
     </g>
   </g>
   <g transform="translate(652 256)">
-    <g class="message question" style="--delay:7s">
+    <g class="message question" style="--delay:15.8s">
       <rect width="228" height="42" rx="20"/>
       <text x="17" y="27">And on race weekends?</text>
     </g>
   </g>
   <g transform="translate(470 309)">
-    <g class="message" style="--delay:8.3s">
+    <g class="message" style="--delay:17.1s">
       <rect width="365" height="68" rx="20"/>
       <text x="17" y="27">Ferrari all the way. I’m rooting for</text>
       <text x="17" y="53">Charles Leclerc. 🏎️</text>
     </g>
   </g>
   <g transform="translate(617 388)">
-    <g class="message question" style="--delay:10s">
+    <g class="message question" style="--delay:18.9s">
       <rect width="263" height="42" rx="20"/>
       <text x="17" y="27">What’s on the turntable?</text>
     </g>
   </g>
   <g transform="translate(470 441)">
-    <g class="message" style="--delay:11.3s">
+    <g class="message" style="--delay:20.2s">
       <rect width="393" height="42" rx="20"/>
       <text x="17" y="27">🎧 rosie. I love ROSÉ from BLACKPINK.</text>
     </g>
