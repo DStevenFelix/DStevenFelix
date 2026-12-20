@@ -5,9 +5,9 @@
 <g fill="#8393ad"><path d="M686 47l-8-5v10zM686 118l-8-5v10z"/></g>
 <text x="24" y="52">Query 1</text><text x="24" y="123">Query 2</text>
 <g fill="#202f4d"><rect x="161" y="26" width="183" height="42" rx="7"/><rect x="161" y="97" width="183" height="42" rx="7"/></g>
-<g text-anchor="middle"><text x="252" y="53">Find red cars</text><text x="252" y="124">Find red cars</text>
+<g text-anchor="middle"><text x="252" y="53">Find red cars</text><text x="252" y="124">Match filter</text>
 <rect x="401" y="26" width="196" height="42" rx="7" fill="#352e33" stroke="#d89762"/><rect x="401" y="97" width="196" height="42" rx="7" fill="#17373c" stroke="#6ee7c5"/>
 <text x="499" y="53" style="fill:#ffc889">Save view</text><text x="499" y="124" style="fill:#88efcc">Reuse view</text></g>
-<text x="700" y="53">Count</text><text x="700" y="124">Group by make</text>
+<text x="700" y="53">Count photos</text><text x="700" y="124">Group by make</text>
 <g class="pulse"><circle r="4" fill="#ffbd83"><animateMotion dur="6s" repeatCount="indefinite" path="M101 47H159M345 47H400M598 47H677" keyPoints="0;1;1" keyTimes="0;.42;1" calcMode="linear"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.39;.42;1" dur="6s" repeatCount="indefinite"/></circle>
 <circle r="4" fill="#84efce"><animate attributeName="cx" values="101;101;159;345;400;598;676" keyTimes="0;.5;.62;.64;.76;.79;1" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.5;.52;.96;1" dur="6s" repeatCount="indefinite"/><animate attributeName="cy" values="118;118" dur="6s" repeatCount="indefinite"/></circle></g></svg>

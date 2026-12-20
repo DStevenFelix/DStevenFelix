@@ -16,13 +16,13 @@
       #hello {animation-delay:.08s} #ask {animation-delay:1.15s}
       #reply {animation-delay:2.75s} #follow {animation-delay:3.9s}
       #dots {animation:enter .15s 1.85s both,vanish .01s 2.72s forwards}
-      #dots circle {animation:typing .6s infinite}
+      #dots circle {animation:typing .6s 2}
     }
     @media (prefers-reduced-motion:reduce) {#dots {display:none}}
   </style>
   <!-- Edit the English text here. Keep each line within its bubble. -->
   <g class="bubble" id="hello">
-    <rect class="message" x="8" y="4" width="542" height="74" rx="22"/>
+    <rect class="message" x="8" y="4" width="461" height="74" rx="22"/>
     <path class="message" d="M9 51 Q11 72 1 78 Q22 78 29 65Z"/>
     <text class="answer" x="27" y="33">Hi, I’m Cunyuan. I live in Nanjing.</text>
     <text class="answer" x="27" y="60">I’m a master’s student at Southeast University.</text>
@@ -34,13 +34,13 @@
   </g>
   <g id="dots" fill="#8a98aa"><circle cx="29" cy="162" r="5"/><circle cx="46" cy="162" r="5" style="animation-delay:.15s"/><circle cx="63" cy="162" r="5" style="animation-delay:.3s"/></g>
   <g class="bubble" id="reply">
-    <rect class="message" x="8" y="140" width="575" height="46" rx="21"/>
-    <text class="answer" x="27" y="169">I study how AI agents learn from their past attempts.</text>
+    <rect class="message" x="8" y="140" width="493" height="46" rx="21"/>
+    <text class="answer" x="27" y="169">I study how AI agents learn from experience.</text>
   </g>
   <g class="bubble" id="follow">
-    <rect class="message" x="8" y="192" width="673" height="61" rx="21"/>
+    <rect class="message" x="8" y="192" width="578" height="61" rx="21"/>
     <path class="message" d="M9 228 Q11 248 1 253 Q22 253 29 240Z"/>
-    <text class="answer" x="27" y="218">My thesis was about reusing work across database queries.</text>
-    <text class="answer" x="27" y="242">Now I’m asking what an agent can reuse when the task changes.</text>
+    <text class="answer" x="27" y="218">In my thesis, I studied how queries can share results.</text>
+    <text class="answer" x="27" y="242">Now I ask what an agent can reuse when a task changes.</text>
   </g>
 </svg>
