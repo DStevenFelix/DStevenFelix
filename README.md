@@ -22,8 +22,6 @@ I’m open to job opportunities and research collaborations.
 
 ## Repositories
 
-| Repository | Focus | Stars |
+| Repository | Description | Stars |
 | --- | --- | ---: |
-| [IVMS](https://github.com/DStevenFelix/IVMS) | Undergraduate thesis · Semantic queries and view reuse | [![Stars](https://img.shields.io/github/stars/DStevenFelix/IVMS?style=flat&label=Stars&color=ffab85&labelColor=242d39)](https://github.com/DStevenFelix/IVMS/stargazers) |
-| [Fire Localization](https://github.com/DStevenFelix/fire-localization-demo) | Industry project · Fire localization agent | [![Stars](https://img.shields.io/github/stars/DStevenFelix/fire-localization-demo?style=flat&label=Stars&color=ffab85&labelColor=242d39)](https://github.com/DStevenFelix/fire-localization-demo/stargazers) |
-| [Cyber Doctor](https://github.com/ZeroTang05/cyber-doctor) | Open-source · Contributor | [![Stars](https://img.shields.io/github/stars/ZeroTang05/cyber-doctor?style=flat&label=Stars&color=ffab85&labelColor=242d39)](https://github.com/ZeroTang05/cyber-doctor/stargazers) |
+| [IVMS](https://github.com/DStevenFelix/IVMS) | Intermediate View Management System for Regular Semantic Queries | [![Stars](https://img.shields.io/github/stars/DStevenFelix/IVMS?style=flat&label=Stars&color=ffab85&labelColor=242d39)](https://github.com/DStevenFelix/IVMS/stargazers) |
