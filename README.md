@@ -1,6 +1,6 @@
-<img src="assets/shanghai.svg" width="100%" alt="A corgi walks beside a pink keyboard as code scrolls, a record spins and rain passes over Shanghai at sunset.">
+<img src="assets/shanghai.svg" width="100%" alt="Cunyuan Dang">
 
-<img src="assets/intro.svg" width="100%" alt="Cunyuan Dang · Master’s student at Southeast University in Nanjing · I work on AI agents that help people save time at work.">
+<img src="assets/intro.svg" width="100%" alt="About Cunyuan Dang">
 
 <p>
   <a href="mailto:klaus.dangcun@gmail.com"><img src="assets/contact/gmail.svg" width="40" height="40" alt="Email Cunyuan Dang" title="klaus.dangcun@gmail.com"></a> &nbsp;
