@@ -8,6 +8,8 @@
   <a href="https://scholar.google.com/citations?user=7DQuV6oAAAAJ&amp;hl=en"><img src="assets/contact/scholar.svg" width="40" height="40" alt="Google Scholar" title="Google Scholar"></a>
 </p>
 
+**Personal Website** · [dstevenfelix.github.io](https://dstevenfelix.github.io/) — Projects, papers, updates, and interactive personal space.
+
 ## Research
 
 I study how to make AI agents more efficient at everyday tasks.
