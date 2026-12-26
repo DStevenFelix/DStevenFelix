@@ -27,3 +27,4 @@ I’m open to job opportunities and research collaborations.
 | Repository | Description | Stars |
 | --- | --- | ---: |
 | [IVMS](https://github.com/DStevenFelix/IVMS) | Intermediate View Management System for Regular Semantic Queries | [![Stars](https://img.shields.io/github/stars/DStevenFelix/IVMS?style=flat&label=Stars&color=ffab85&labelColor=242d39)](https://github.com/DStevenFelix/IVMS/stargazers) |
+| [ResumeTrail](https://github.com/DStevenFelix/ResumeTrail) | A local-first Chrome side panel for saving tabs, notes, and task checkpoints. Resume a workspace in one click, with optional AI tab organization. | [![Stars](https://img.shields.io/github/stars/DStevenFelix/ResumeTrail?style=flat&label=Stars&color=ffab85&labelColor=242d39)](https://github.com/DStevenFelix/ResumeTrail/stargazers) |

@@ -2,14 +2,14 @@ name: Sync Pinned Repositories
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    # GitHub Actions minimum interval (every 5 min), offset off :00/:05/:30 peak congestion slots
+    - cron: "3,8,13,18,23,28,33,38,43,48,53,58 * * * *"
   workflow_dispatch:
+  repository_dispatch:
+    types: [sync-pinned-repos]
   push:
     branches:
       - main
-    paths:
-      - ".github/workflows/sync-pinned-repos.yml"
-      - "scripts/sync_pinned_repos.py"
 
 permissions:
   contents: write
